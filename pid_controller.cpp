@@ -18,6 +18,8 @@ public:
     void reset() { prev_error = 0.0; integral = 0.0; }
 
 private:
+
+#include <cmath>
     double kp, ki, kd, dt;
     double prev_error;
     double integral;
